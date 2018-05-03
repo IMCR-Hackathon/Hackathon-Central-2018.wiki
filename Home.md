@@ -6,12 +6,14 @@ Organizers: Kristin Vanderbilt (kvanderbilt7@gmail.com) and Colin Smith (csmith.
 
 List of important links:
 * [Call for participation](https://environmentaldatainitiative.org/events/training-webinars-workshops/hackathon-for-information-management-code-registry/)
+* [Code of conduct](https://environmentaldatainitiative.org/about/environmental-data-initiative-code-of-conduct/)
+* [Agenda](https://docs.google.com/document/d/1VJspDwwwkq_WDxOl6zeqXnV0n99Gc_8tP2Jek_ZOVfo/edit)
 * [Share your ideas before the hackathon](https://github.com/IMCR-Hackathon/HackathonCentral/issues)
 * [List of participants](https://github.com/IMCR-Hackathon/HackathonCentral/wiki/List-of-participants)
 * Logistics
 * Area Restaurants
-* Hackathon agenda
-* Resources
+* Resources:
+    * [OntoSoft: Capturing Scientific Software Metadata](https://www.isi.edu/~gil/papers/gil-etal-kcap2015.pdf) (paper)
 * Pre-hackathon webinar (date-time TBD)
 * Projects:
     * Project 1
