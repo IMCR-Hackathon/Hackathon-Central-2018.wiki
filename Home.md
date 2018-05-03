@@ -7,7 +7,7 @@ Organizers: Kristin Vanderbilt (kvanderbilt7@gmail.com) and Colin Smith (csmith.
 List of important links:
 * [Call for participation](https://environmentaldatainitiative.org/events/training-webinars-workshops/hackathon-for-information-management-code-registry/)
 * [Share your ideas before the hackathon](https://github.com/IMCR-Hackathon/HackathonCentral/issues)
-* List of participants
+* [List of participants](https://github.com/IMCR-Hackathon/HackathonCentral/wiki/List-of-participants)
 * Logistics
 * Area Restaurants
 * Hackathon agenda
