@@ -10,7 +10,7 @@ List of important links:
 * [Agenda](https://docs.google.com/document/d/1VJspDwwwkq_WDxOl6zeqXnV0n99Gc_8tP2Jek_ZOVfo/edit) (tentative)
 * [Share your ideas before the hackathon](https://github.com/IMCR-Hackathon/HackathonCentral/issues)
 * [List of participants](https://github.com/IMCR-Hackathon/HackathonCentral/wiki/List-of-participants)
-* Logistics
+* [Logistics](https://github.com/IMCR-Hackathon/HackathonCentral/wiki/Logistics)
 * Area Restaurants
 * Resources:
     * [OntoSoft: Capturing Scientific Software Metadata](https://www.isi.edu/~gil/papers/gil-etal-kcap2015.pdf) (paper)
