@@ -1,0 +1,15 @@
+|Name|Institution|Goals/Interests|Project|Twitter|
+|----|-----------|---------------|-------|-------|
+| Blake, Rachael | University of Washington | | | |
+| Cawley, Kaelin | [National Ecological Observatory Network (NEON)](https://www.neonscience.org/) | | | |
+| Collins, Jamie | University of Washington [School of Oceanography](https://www.ocean.washington.edu/) and [eScience Institute](http://escience.washington.edu/) | | | |
+| Dodge, Celeste | [Pepperwood Preserve](https://www.pepperwoodpreserve.org/) | | | |
+| Droghini, Amanda | [Alaska Center for Conservation Science](http://accs.uaa.alaska.edu/) | | | |
+| Earl, Stevan | [Central Arizona-Phoenix LTER](https://sustainability.asu.edu/caplter/) | | | |
+| EDI | [Environmental Data Initiative](https://environmentaldatainitiative.org/) | | | @EDIgotdata |
+| Kilduff, Patrick | [Homes.com](https://www.homes.com/) | | | |
+| Porter, John | [Virginia Coast Reserve LTER](https://www.vcrlter.virginia.edu/home2/) | | | |
+| Shannon, Joe | Michigan Technological University | | | |
+| Smith, Colin | [Environmental Data Initiative](https://environmentaldatainitiative.org/) | | | @c0linsmth |
+| Vanderbilt, Kristin | [Environmental Data Initiative](https://environmentaldatainitiative.org/), [Florida Coastal Everglades LTER](http://fcelter.fiu.edu/) | | | @vanderbik |
+| Whiteaker, Tim | [Beaufort Lagoon Ecosystems LTER](https://ble.lternet.edu/) | | | |
