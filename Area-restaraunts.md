@@ -15,4 +15,13 @@
 
 
 
-**Area restaurants (walking distance from the UNM):**
+**Area restaurants (walking distance from the hotel):**
+
+| Restaurant | Type | Location |
+|------------|------|----------|
+| BRAVO Cucina Italiana | Italian | [2220 Louisiana Blvd NE](https://goo.gl/maps/nU8SoZrZfpm) |
+| Elephant Bar Restaurant | Pan-Asian | [2240 Louisiana Blvd NE](https://goo.gl/maps/2J5TMSxT6jk) |
+| Japanese Kitchen Steak House | Japanese | [6521 Americas Pkwy](https://goo.gl/maps/gC5LvKf1J6E2) |
+| Pie Wei | Pan-Asian | [2201 Louisiana Blvd NE Suite G](https://goo.gl/maps/TNgjb1SLkxA2) |
+| Trader Joe's | Grocery | [2200 uptown Loop Rd NE](https://goo.gl/maps/5KV8Miwxyoq)
+
