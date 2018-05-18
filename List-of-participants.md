@@ -1,4 +1,4 @@
-|Name|Institution|Goals/Interests|Project|Twitter|
+|Name|Institution|Flight Arrival|Flight Departure|Twitter Handle|
 |----|-----------|---------------|-------|-------|
 | Blake, Rachael | University of Washington | | | |
 | Cawley, Kaelin | [National Ecological Observatory Network (NEON)](https://www.neonscience.org/) | | | |
