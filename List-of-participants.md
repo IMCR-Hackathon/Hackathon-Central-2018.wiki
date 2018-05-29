@@ -12,4 +12,4 @@
 | Shannon, Joe | Michigan Technological University | | | |
 | Smith, Colin | [Environmental Data Initiative](https://environmentaldatainitiative.org/) | | | @c0linsmth |
 | Vanderbilt, Kristin | [Environmental Data Initiative](https://environmentaldatainitiative.org/), [Florida Coastal Everglades LTER](http://fcelter.fiu.edu/) | | | @vanderbik |
-| Whiteaker, Tim | [Beaufort Lagoon Ecosystems LTER](https://ble.lternet.edu/) | 2:10p from AUS on SWA | 11:55a | |
+| Whiteaker, Tim | [Beaufort Lagoon Ecosystems LTER](https://ble.lternet.edu/) | 2:10p from DFW on SWA | 11:55a | |
