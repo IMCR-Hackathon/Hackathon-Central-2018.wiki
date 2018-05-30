@@ -1,7 +1,7 @@
 |Name|Institution|Flight Arrival|Flight Departure|Twitter Handle|
 |----|-----------|---------------|-------|-------|
 | Blake, Rachael | University of Washington | | | |
-| Cawley, Kaelin | [National Ecological Observatory Network (NEON)](https://www.neonscience.org/) | | | |
+| Cawley, Kaelin | [National Ecological Observatory Network (NEON)](https://www.neonscience.org/) |12:49p DEN to ABQ | 9:52a| |
 | Collins, Jamie | University of Washington [School of Oceanography](https://www.ocean.washington.edu/) and [eScience Institute](http://escience.washington.edu/) | | | |
 | Dodge, Celeste | [Pepperwood Preserve](https://www.pepperwoodpreserve.org/) | | | |
 | Droghini, Amanda | [Alaska Center for Conservation Science](http://accs.uaa.alaska.edu/) | | | |
