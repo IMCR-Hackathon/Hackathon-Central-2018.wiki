@@ -9,7 +9,7 @@
 | EDI | [Environmental Data Initiative](https://environmentaldatainitiative.org/) | | | @EDIgotdata |
 | Kilduff, Patrick | [Homes.com](https://www.homes.com/) | | | |
 | Porter, John | [Virginia Coast Reserve LTER](https://www.vcrlter.virginia.edu/home2/) | | | |
-| Shannon, Joe | Michigan Technological University | | | |
+| Shannon, Joe | Michigan Technological University | 12:19p from ORD on United | 12:55p | @variablesource |
 | Smith, Colin | [Environmental Data Initiative](https://environmentaldatainitiative.org/) | | | @c0linsmth |
 | Vanderbilt, Kristin | [Environmental Data Initiative](https://environmentaldatainitiative.org/), [Florida Coastal Everglades LTER](http://fcelter.fiu.edu/) | | | @vanderbik |
 | Whiteaker, Tim | [Beaufort Lagoon Ecosystems LTER](https://ble.lternet.edu/) | 2:10p from DFW on SWA | 11:55a | |
