@@ -5,7 +5,7 @@
 | Collins, Jamie | University of Washington [School of Oceanography](https://www.ocean.washington.edu/) and [eScience Institute](http://escience.washington.edu/) | | | |
 | Dodge, Celeste | [Pepperwood Preserve](https://www.pepperwoodpreserve.org/) | | | |
 | Droghini, Amanda | [Alaska Center for Conservation Science](http://accs.uaa.alaska.edu/) | | | |
-| Earl, Stevan | [Central Arizona-Phoenix LTER](https://sustainability.asu.edu/caplter/) | | | |
+| Earl, Stevan | [Central Arizona-Phoenix LTER](https://sustainability.asu.edu/caplter/) | Southwest 15:45 | Southwest 9:55 | @StevanEarl |
 | EDI | [Environmental Data Initiative](https://environmentaldatainitiative.org/) | | | @EDIgotdata |
 | Kilduff, Patrick | [Homes.com](https://www.homes.com/) | | | |
 | Porter, John | [Virginia Coast Reserve LTER](https://www.vcrlter.virginia.edu/home2/) | | | |
