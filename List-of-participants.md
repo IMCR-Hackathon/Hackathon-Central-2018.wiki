@@ -1,6 +1,6 @@
 |Name|Institution|Flight Arrival|Flight Departure|Twitter Handle|
 |----|-----------|---------------|-------|-------|
-| Blake, Rachael | University of Washington | | | |
+| Blake, Rachael | University of Washington |20:36 from DEN on United |12:55 | |
 | Cawley, Kaelin | [National Ecological Observatory Network (NEON)](https://www.neonscience.org/) |12:49p from DEN on United | 9:52a| |
 | Collins, Jamie | University of Washington [School of Oceanography](https://www.ocean.washington.edu/) and [eScience Institute](http://escience.washington.edu/) | | | |
 | Dodge, Celeste | [Pepperwood Preserve](https://www.pepperwoodpreserve.org/) | | | |
