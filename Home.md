@@ -14,11 +14,7 @@ List of important links:
 * [Logistics](https://github.com/IMCR-Hackathon/HackathonCentral/wiki/Logistics)
 * Resources:
     * [OntoSoft: Capturing Scientific Software Metadata](https://www.isi.edu/~gil/papers/gil-etal-kcap2015.pdf) (paper)
-* Pre-hackathon webinar (date-time TBD)
-* Projects:
-    * Project 1
-        * Shared notes
-        * Final report
+* Pre-hackathon webinar (2018-05-18 13:00 EDT)
 
 
 
