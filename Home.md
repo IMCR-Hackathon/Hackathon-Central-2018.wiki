@@ -15,6 +15,7 @@ List of important links:
 * Resources:
     * [OntoSoft: Capturing Scientific Software Metadata](https://www.isi.edu/~gil/papers/gil-etal-kcap2015.pdf) (paper)
 * Pre-hackathon webinar (2018-05-18 13:00 EDT)
+* [Google Drive](https://drive.google.com/drive/folders/1qoDwDfj-S8NH_G_-LKnxq8O8unyxeMv5)
 
 
 
