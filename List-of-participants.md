@@ -7,7 +7,7 @@
 | Droghini, Amanda | [Alaska Center for Conservation Science](http://accs.uaa.alaska.edu/) | | | |
 | Earl, Stevan | [Central Arizona-Phoenix LTER](https://sustainability.asu.edu/caplter/) | Southwest 15:45 | Southwest 9:55 | @StevanEarl |
 | EDI | [Environmental Data Initiative](https://environmentaldatainitiative.org/) | | | @EDIgotdata |
-| Kilduff, Patrick | [Homes.com](https://www.homes.com/) | | | |
+| Kilduff, Patrick | [Homes.com](https://www.homes.com/) | Southwest 9:25 pm | Southwest 8:15 am | Not a Tweeter |
 | Porter, John | [Virginia Coast Reserve LTER](https://www.vcrlter.virginia.edu/home2/) | 10:55a Delta |6:20a Delta 852 | |
 | Shannon, Joe | Michigan Technological University | 12:19p from ORD on United | 12:55p | @variablesource |
 | Smith, Colin | [Environmental Data Initiative](https://environmentaldatainitiative.org/) | | | @c0linsmth |
