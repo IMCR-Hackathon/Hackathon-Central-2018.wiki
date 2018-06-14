@@ -10,6 +10,6 @@
 | Kilduff, Patrick | [Homes.com](https://www.homes.com/) | Southwest 9:25 pm | Southwest 8:15 am | Not a Tweeter |
 | Porter, John | [Virginia Coast Reserve LTER](https://www.vcrlter.virginia.edu/home2/) | 10:55a Delta |6:20a Delta 852 | |
 | Shannon, Joe | Michigan Technological University | 12:19p from ORD on United | 12:55p | @variablesource |
-| Smith, Colin | [Environmental Data Initiative](https://environmentaldatainitiative.org/) | | | @c0linsmth |
+| Smith, Colin | [Environmental Data Initiative](https://environmentaldatainitiative.org/) | |09:55 | @c0linsmth |
 | Vanderbilt, Kristin | [Environmental Data Initiative](https://environmentaldatainitiative.org/), [Florida Coastal Everglades LTER](http://fcelter.fiu.edu/) | | | @vanderbik |
 | Whiteaker, Tim | [Beaufort Lagoon Ecosystems LTER](https://ble.lternet.edu/) | 2:10p from DFW on SWA | 11:55a | |
