@@ -5,6 +5,7 @@ The command center of the hackathon serves as the main location for all particip
 Organizers: Kristin Vanderbilt (kvanderbilt7@gmail.com) and Colin Smith (csmith.tar@gmail.com).
 
 List of important links:
+* [Post hackathon summary](https://github.com/IMCR-Hackathon/HackathonCentral/wiki/Post-hackathon-summary)
 * [Call for participation](https://environmentaldatainitiative.org/events/training-webinars-workshops/hackathon-for-information-management-code-registry/)
 * [Overview](https://github.com/IMCR-Hackathon/HackathonCentral/wiki/Overview)
 * [Code of conduct](https://environmentaldatainitiative.org/about/environmental-data-initiative-code-of-conduct/)
