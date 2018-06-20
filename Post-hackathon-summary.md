@@ -7,3 +7,32 @@ Day 2 began with a little more design work and communication between projects to
 The third and final day of the hackathon was split between software development and project documentation. What was not developed was documented into a project roadmap and a set of issues logged in the GitHub repositories of each project. A contact was established for each project, and each project team expressed commitment to continued software development.
 
 All hackathon projects were listed in the [Information Management Code Registry (IMCR)](http://imcr.ontosoft.org/#list), a new resource for environmental data users in need of information management software solutions, and a place for software developers to share related work with others. The IMCR is implemented in [OntoSoft](http://www.ontosoft.org/), which is an intelligent system to help scientists to share their code and make it more reusable, Additionally noteworthy is that the IMCR is apart of the [Earth and Science Information Partnership (ESIP)](http://www.esipfed.org/) and has regular meetings the first Wednesday of each month at 14:00 EST to discuss software projects, community needs, and future efforts. Stop by [the IMCR wiki](http://wiki.esipfed.org/index.php/IM_Code_Registry) for news, events, meeting minutes, the mailing list, and teleconferences. Hope to see you there!
+
+### Photo gallery
+
+![](https://github.com/IMCR-Hackathon/HackathonCentral/blob/master/images/IMG_6355.jpeg)
+Arriving in Albuquerque NM.
+
+![](https://github.com/IMCR-Hackathon/HackathonCentral/blob/master/images/IMG_6481.jpeg)
+Personal introductions and project pitches.
+
+![](https://github.com/IMCR-Hackathon/HackathonCentral/blob/master/images/IMG_6483.jpeg)
+Project pitches (1 of 2).
+
+![](https://github.com/IMCR-Hackathon/HackathonCentral/blob/master/images/IMG_6484.jpeg)
+Project pitches (2 of 2).
+
+![](https://github.com/IMCR-Hackathon/HackathonCentral/blob/master/images/IMG_6482.jpeg)
+Identifying common themes.
+
+![](https://github.com/IMCR-Hackathon/HackathonCentral/blob/master/images/IMG_6508.jpeg)
+Project "QA/QC" notes.
+
+![](https://github.com/IMCR-Hackathon/HackathonCentral/blob/master/images/IMG_6485.jpeg)
+Project "taxonomy" notes.
+
+![](https://github.com/IMCR-Hackathon/HackathonCentral/blob/master/images/IMG_6486.jpeg)
+Project development.
+
+![](https://github.com/IMCR-Hackathon/HackathonCentral/blob/master/images/IMG_6492.jpeg)
+Group photo.
